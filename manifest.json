@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "files": [
+  "content/liftoff-1.js",
+  "content/liftoff-2.js",
+  "content/orbit-1.js",
+  "content/orbit-2.js",
+  "content/orbit-3.js",
+  "content/orbit-4.js",
+  "content/moon-1.js",
+  "content/moon-2.js",
+  "content/moon-3.js",
+  "content/moon-4.js",
+  "content/deep-1.js",
+  "content/deep-2.js",
+  "content/deep-3.js",
+  "content/deep-4.js",
+  "content/kaelyra-1.js",
+  "content/kaelyra-2.js",
+  "content/kaelyra-3.js"
+ ]
+}
