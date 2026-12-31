@@ -26,6 +26,9 @@ for(const T of Object.values(w.RZT)){
  if(T.listen&&typeof T.listen.audio==='string')P(T.listen.audio);
  if(T.send&&T.send.twist)P(T.send.twist.msg);
 }
+
+const X=t=>{const g=parseInt(H(norm(t)),36)%2?'F':'M',pl=POOL[g];add(t,0,pl[parseInt(H(norm(t)+'x'),36)%pl.length],g);};
+for(const ex of Object.values(w.RZX||{}))(ex.qs||[]).forEach(q=>{if(q.t==='listen')X(q.audio);else if(q.t==='speak')X(q.say);else if(q.t==='read')X(q.text);else if(q.t==='fix')X(q.s);});
 const list=[...out.values()];
 fs.writeFileSync(path.join(__dirname,'phrases.json'),JSON.stringify(list));
 console.log(list.length+' frases, '+list.reduce((a,x)=>a+x.text.length,0)+' caracteres');
